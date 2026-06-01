@@ -1,0 +1,43 @@
+{
+  "name": "AutoShop Pro - Gestión de Talleres",
+  "short_name": "AutoShop Pro",
+  "description": "SaaS de gestión para talleres mecánicos. Controla órdenes, clientes, inventario y facturas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#150f23",
+  "theme_color": "#150f23",
+  "orientation": "portrait-primary",
+  "scope": "/",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "screenshots": [
+    {
+      "src": "/screenshot-dashboard.png",
+      "sizes": "1280x720",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Dashboard de AutoShop Pro"
+    },
+    {
+      "src": "/screenshot-mobile.png",
+      "sizes": "750x1334",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Vista móvil de órdenes"
+    }
+  ]
+}
